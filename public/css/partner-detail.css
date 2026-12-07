@@ -9,6 +9,7 @@
   min-height: 540px;
   max-height: 800px;
   overflow: hidden;
+  background-color: #141413;
 }
 .partner-hero__img {
   position: absolute;
@@ -103,6 +104,7 @@
   max-height: 140px;
   width: auto;
   object-fit: contain;
+  border-radius: 6px;
   margin-bottom: 0;
   /* Adjust based on the actual logo color; if it's dark, you might want to invert it 
      but the Able logo has a dark background itself, so let's keep it as is or add brightness */
@@ -180,6 +182,7 @@
   max-width: 220px;
   max-height: 110px;
   object-fit: contain;
+  border-radius: 6px;
 }
 .partner-sidebar__info {
   padding: 24px 28px;

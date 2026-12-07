@@ -145,6 +145,7 @@
   width: 44px;
   height: 44px;
   background: rgba(255,255,255,0.85);
+  color: var(--ink);
   border: 1px solid rgba(0,0,0,0.08);
   cursor: pointer;
   display: flex;
@@ -156,7 +157,7 @@
 .pd-inline-slider:hover .pd-inline-arrow { opacity: 1; }
 .pd-inline-arrow:focus-visible { opacity: 1; }
 .pd-inline-arrow:hover { background: #fff; }
-.pd-inline-arrow svg { width: 20px; height: 20px; stroke: var(--ink); pointer-events: none; }
+.pd-inline-arrow svg { width: 20px; height: 20px; stroke: currentColor; pointer-events: none; }
 .pd-inline-arrow--left  { left: 12px; }
 .pd-inline-arrow--right { right: 12px; }
 
@@ -290,19 +291,20 @@
   width: 52px;
   height: 52px;
   background: rgba(255,255,255,0.92);
+  color: var(--ink);
   border: 1px solid var(--border);
   cursor: pointer;
   display: flex;
   align-items: center;
   justify-content: center;
   opacity: 0;
-  transition: opacity 0.25s ease, background 0.2s ease, transform 0.2s ease;
+  transition: opacity 0.25s ease, background 0.2s ease, color 0.2s ease, transform 0.2s ease;
   pointer-events: none;
 }
 .pd-hover-arrow svg {
   width: 20px;
   height: 20px;
-  stroke: var(--ink);
+  stroke: currentColor;
 }
 .pd-hover-arrow--left  { left: 20px; }
 .pd-hover-arrow--right { right: 20px; }
@@ -314,10 +316,11 @@
 }
 .pd-hover-arrow:hover {
   background: var(--ink);
+  color: #fff;
   transform: translateY(-50%) scale(1.08);
 }
 .pd-hover-arrow:hover svg {
-  stroke: #fff;
+  stroke: currentColor;
 }
 
 /* Sliding row of photos */
@@ -434,18 +437,19 @@
   width: 44px;
   height: 44px;
   background: white;
+  color: var(--ink);
   border: 1px solid rgba(255,255,255,0.2);
   cursor: pointer;
   display: flex;
   align-items: center;
   justify-content: center;
-  transition: background 0.2s ease;
+  transition: background 0.2s ease, color 0.2s ease;
 }
-.pd-lightbox__close:hover { background: #4a5940; }
+.pd-lightbox__close:hover { background: #4a5940; color: #FFFFFF; }
 .pd-lightbox__close svg {
   width: 18px;
   height: 18px;
-  stroke: #000000;
+  stroke: currentColor;
   pointer-events: none;
 }
 
@@ -457,21 +461,23 @@
   width: 52px;
   height: 52px;
   background: white;
+  color: var(--ink);
   border: 1px solid #11111124;
   cursor: pointer;
   display: flex;
   align-items: center;
   justify-content: center;
-  transition: background 0.2s ease, transform 0.2s ease;
+  transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
 }
 .pd-lightbox__arrow:hover {
   background: #4a5940;
+  color: #FFFFFF;
   transform: translateY(-50%) scale(1.08);
 }
 .pd-lightbox__arrow svg {
   width: 22px;
   height: 22px;
-  stroke: #000000;
+  stroke: currentColor;
   pointer-events: none;
 }
 .pd-lightbox__arrow--left  { left: 28px; }

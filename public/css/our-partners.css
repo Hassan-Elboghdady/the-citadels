@@ -148,6 +148,7 @@ a.partner-card__img-wrap {
   max-width: 130px;
   width: auto;
   object-fit: contain;
+  border-radius: 6px;
 }
 
 /* Text */

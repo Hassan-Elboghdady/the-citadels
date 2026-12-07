@@ -1,132 +1,139 @@
 <!DOCTYPE html>
 <html lang="<%= lang %>" dir="<%= t.dir %>">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title><%= title %></title>
+  <meta name="color-scheme" content="only light">
+  <meta name="theme-color" content="#007F00">
+  <title>
+    <%= title %>
+  </title>
   <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
   <meta name="description" content="<%= description %>">
   <meta property="og:title" content="<%= title %>">
   <meta property="og:description" content="<%= description %>">
   <meta property="og:type" content="website">
-  <link rel="stylesheet" href="/css/main.min.css?v=9">
+  <link rel="stylesheet" href="/css/main.min.css?v=10">
   <link rel="stylesheet" href="/css/legal.min.css">
 </head>
+
 <body>
   <%- include('partials/header') %>
 
-  <main id="main-content">
-    <div class="page-intro">
-      <div class="container container--tight">
-        <h1><%- t.terms.h1 %></h1>
-        <p class="legal-date"><%- t.terms.updated %></p>
+    <main id="main-content">
+      <div class="page-intro">
+        <div class="container container--tight">
+          <h1><%- t.terms.h1 %></h1>
+          <p class="legal-date"><%- t.terms.updated %></p>
+        </div>
       </div>
-    </div>
 
-    <section class="legal-body">
-      <div class="container container--tight">
-        <article class="legal-content">
+      <section class="legal-body">
+        <div class="container container--tight">
+          <article class="legal-content">
 
-          <h2><%- t.terms.s1H %></h2>
-          <p><%- t.terms.s1P1 %></p>
-          <p><%- t.terms.s1P2 %></p>
-          <p><%- t.terms.s1P3 %></p>
+            <h2><%- t.terms.s1H %></h2>
+            <p><%- t.terms.s1P1 %></p>
+            <p><%- t.terms.s1P2 %></p>
+            <p><%- t.terms.s1P3 %></p>
 
-          <h2><%- t.terms.s2H %></h2>
-          <p><%- t.terms.s2P1 %></p>
-          <p><%- t.terms.s2P2 %></p>
+            <h2><%- t.terms.s2H %></h2>
+            <p><%- t.terms.s2P1 %></p>
+            <p><%- t.terms.s2P2 %></p>
 
-          <h2><%- t.terms.s3H %></h2>
-          <p><%- t.terms.s3Intro %></p>
-          <ul>
-            <li><%- t.terms.s3L1 %></li>
-            <li><%- t.terms.s3L2 %></li>
-            <li><%- t.terms.s3L3 %></li>
-            <li><%- t.terms.s3L4 %></li>
-          </ul>
+            <h2><%- t.terms.s3H %></h2>
+            <p><%- t.terms.s3Intro %></p>
+            <ul>
+              <li><%- t.terms.s3L1 %></li>
+              <li><%- t.terms.s3L2 %></li>
+              <li><%- t.terms.s3L3 %></li>
+              <li><%- t.terms.s3L4 %></li>
+            </ul>
 
-          <h2><%- t.terms.s4H %></h2>
-          <p><%- t.terms.s4P1 %></p>
-          <p><%- t.terms.s4P2 %></p>
+            <h2><%- t.terms.s4H %></h2>
+            <p><%- t.terms.s4P1 %></p>
+            <p><%- t.terms.s4P2 %></p>
 
-          <h2><%- t.terms.s5H %></h2>
-          <p><%- t.terms.s5P %></p>
+            <h2><%- t.terms.s5H %></h2>
+            <p><%- t.terms.s5P %></p>
 
-          <h2><%- t.terms.s6H %></h2>
-          <p><%- t.terms.s6P %></p>
+            <h2><%- t.terms.s6H %></h2>
+            <p><%- t.terms.s6P %></p>
 
-          <h2><%- t.terms.s7H %></h2>
-          <p><%- t.terms.s7P1 %></p>
-          <p><%- t.terms.s7P2 %></p>
+            <h2><%- t.terms.s7H %></h2>
+            <p><%- t.terms.s7P1 %></p>
+            <p><%- t.terms.s7P2 %></p>
 
-          <h2><%- t.terms.s8H %></h2>
-          <p><%- t.terms.s8P %></p>
+            <h2><%- t.terms.s8H %></h2>
+            <p><%- t.terms.s8P %></p>
 
-          <h2><%- t.terms.s9H %></h2>
-          <p><%- t.terms.s9P1 %></p>
-          <p><%- t.terms.s9P2 %></p>
+            <h2><%- t.terms.s9H %></h2>
+            <p><%- t.terms.s9P1 %></p>
+            <p><%- t.terms.s9P2 %></p>
 
-          <h2><%- t.terms.s10H %></h2>
-          <p><%- t.terms.s10Intro %></p>
-          <ul>
-            <li><%- t.terms.s10L1 %></li>
-            <li><%- t.terms.s10L2 %></li>
-            <li><%- t.terms.s10L3 %></li>
-            <li><%- t.terms.s10L4 %></li>
-            <li><%- t.terms.s10L5 %></li>
-          </ul>
+            <h2><%- t.terms.s10H %></h2>
+            <p><%- t.terms.s10Intro %></p>
+            <ul>
+              <li><%- t.terms.s10L1 %></li>
+              <li><%- t.terms.s10L2 %></li>
+              <li><%- t.terms.s10L3 %></li>
+              <li><%- t.terms.s10L4 %></li>
+              <li><%- t.terms.s10L5 %></li>
+            </ul>
 
-          <h2><%- t.terms.s11H %></h2>
-          <p><%- t.terms.s11P %></p>
+            <h2><%- t.terms.s11H %></h2>
+            <p><%- t.terms.s11P %></p>
 
-          <h2><%- t.terms.s12H %></h2>
-          <p><%- t.terms.s12P %></p>
+            <h2><%- t.terms.s12H %></h2>
+            <p><%- t.terms.s12P %></p>
 
-          <h2><%- t.terms.s13H %></h2>
-          <p><%- t.terms.s13Intro %></p>
-          <ul>
-            <li><%- t.terms.s13L1 %></li>
-            <li><%- t.terms.s13L2 %></li>
-            <li><%- t.terms.s13L3 %></li>
-          </ul>
-          <p><%- t.terms.s13P2 %></p>
+            <h2><%- t.terms.s13H %></h2>
+            <p><%- t.terms.s13Intro %></p>
+            <ul>
+              <li><%- t.terms.s13L1 %></li>
+              <li><%- t.terms.s13L2 %></li>
+              <li><%- t.terms.s13L3 %></li>
+            </ul>
+            <p><%- t.terms.s13P2 %></p>
 
-          <h2><%- t.terms.s14H %></h2>
-          <p><%- t.terms.s14P %></p>
+            <h2><%- t.terms.s14H %></h2>
+            <p><%- t.terms.s14P %></p>
 
-          <h2><%- t.terms.s15H %></h2>
-          <ul>
-            <li><%- t.terms.s15L1 %></li>
-            <li><%- t.terms.s15L2 %></li>
-            <li><%- t.terms.s15L3 %></li>
-          </ul>
+            <h2><%- t.terms.s15H %></h2>
+            <ul>
+              <li><%- t.terms.s15L1 %></li>
+              <li><%- t.terms.s15L2 %></li>
+              <li><%- t.terms.s15L3 %></li>
+            </ul>
 
-          <h2><%- t.terms.s16H %></h2>
-          <p><%- t.terms.s16P %></p>
+            <h2><%- t.terms.s16H %></h2>
+            <p><%- t.terms.s16P %></p>
 
-          <h2><%- t.terms.s17H %></h2>
-          <p><%- t.terms.s17P %></p>
+            <h2><%- t.terms.s17H %></h2>
+            <p><%- t.terms.s17P %></p>
 
-          <h2><%- t.terms.s18H %></h2>
-          <p><%- t.terms.s18P %></p>
+            <h2><%- t.terms.s18H %></h2>
+            <p><%- t.terms.s18P %></p>
 
-          <h2><%- t.terms.s19H %></h2>
-          <p><%- t.terms.s19P %></p>
-          <div class="legal-address">
-            <p><strong><%- t.legal.company %></strong></p>
-            <p><%- t.legal.phone %>: <a href="tel:+201069631049">+20 106 963 1049</a></p>
-            <p><%- t.legal.phone %>: <a href="tel:+201200142107">+20 120 014 2107</a></p>
-            <p><%- t.legal.whatsapp %>: <a href="https://wa.me/201069631049">+20 106 963 1049</a></p>
-            <p><%- t.legal.email %>: <a href="mailto:info@thecitadels.com">info@thecitadels.com</a></p>
-          </div>
+            <h2><%- t.terms.s19H %></h2>
+            <p><%- t.terms.s19P %></p>
+            <div class="legal-address">
+              <p><strong><%- t.legal.company %></strong></p>
+              <p><%- t.legal.phone %>: <a href="tel:+201069631049">+20 106 963 1049</a></p>
+              <p><%- t.legal.phone %>: <a href="tel:+201200142107">+20 120 014 2107</a></p>
+              <p><%- t.legal.whatsapp %>: <a href="https://wa.me/201069631049">+20 106 963 1049</a></p>
+              <p><%- t.legal.email %>: <a href="mailto:info@thecitadels.org">info@thecitadels.org</a></p>
+            </div>
 
-        </article>
-      </div>
-    </section>
-  </main>
+          </article>
+        </div>
+      </section>
+    </main>
 
-  <%- include('partials/footer') %>
-  <%- include('partials/cookie-consent') %>
-  <script src="/js/main.min.js"></script>
+    <%- include('partials/footer') %>
+      <%- include('partials/cookie-consent') %>
+        <script src="/js/main.min.js"></script>
 </body>
+
 </html>
